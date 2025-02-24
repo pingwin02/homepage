@@ -9,7 +9,7 @@ module.exports = function (eleventyConfig) {
       imgPath = favPath.startsWith("/") ? `assets${favPath}` : `${base}/${favPath || "favicon.ico"}`;
     }
     return `<li class="list-group-item">
-      <a href="${url}" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+      <a href="${url}" rel="noopener noreferrer" class="text-decoration-none">
         <img src="${imgPath}" class="favicon me-2" alt="${linkText}"> ${linkText}
       </a>
     </li>`;
