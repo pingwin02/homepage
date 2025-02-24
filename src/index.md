@@ -7,7 +7,7 @@ subtitle: "Strona główna"
 <h4 class="mt-3">Przydatne linki</h4>
 
 <ul class="list-group mt-3">
-  {% resourceLink "https://youtube.com/@pingwiniasty" "YouTube" "s/desktop/784cc796/img/logos/favicon_32x32.png"%}
+  {% resourceLink "https://youtube.com/@pingwiniasty" "YouTube" "/yt.png"%}
   {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon.ico"%}
   {% resourceLink "https://git.pingwiniasty.pl" "Git" %}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" %}
