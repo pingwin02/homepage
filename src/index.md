@@ -6,7 +6,7 @@ subtitle: "Strona główna"
 
 <h4 class="mt-3">O stronie</h4>
 
-<p>Witaj! Znajdziesz tutaj linki do moich projektów, blogu, kanału oraz różnych zasobów, które tworzyłem lub tworzę i udostępniam. Strona jest miejscem, w którym dzielę się moimi pasjami, projektami oraz aktualnościami związanymi z moją działalnością w internecie.</p>
+<p>Witaj! Znajdziesz tutaj linki do moich projektów, blogu, kanału oraz różnych zasobów, które tworzę i udostępniam.</p>
 
 <h4 class="mt-3">Przydatne linki</h4>
 
