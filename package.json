@@ -4,8 +4,8 @@
   "scripts": {
     "start": "eleventy --serve",
     "prestart": "rm -rf dist/* && prettier . --write",
-    "build": "eleventy",
-    "prebuild": "npm run prestart"
+    "build": "rm -rf prod/* && eleventy --output=prod",
+    "prebuild": "rm -rf prod/* && rm -rf dist"
   },
   "type": "commonjs",
   "devDependencies": {

@@ -11,6 +11,8 @@ subtitle: "Strona główna"
   {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon.ico"%}
   {% resourceLink "https://git.pingwiniasty.pl" "Git" %}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" %}
+  {% resourceLink "https://dash.pingwiniasty.pl" "Dashboard" "/link.ico"%}
+  {% resourceLink "https://logs.pingwiniasty.pl" "Logs" "/link.ico"%}
 </ul>
 
 <h4 class="mt-3">Projekty</h4>
