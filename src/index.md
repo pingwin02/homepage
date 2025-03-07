@@ -12,7 +12,7 @@ subtitle: "Strona główna"
 
 <ul class="list-group mt-3">
   {% resourceLink "https://youtube.com/@pingwiniasty" "YouTube" "/yt.png"%}
-  {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon.ico"%}
+  {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/icon.png"%}
   {% resourceLink "https://git.pingwiniasty.pl" "Git" %}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" %}
   {% resourceLink "https://dash.pingwiniasty.pl" "Dashboard" "/link.ico"%}
