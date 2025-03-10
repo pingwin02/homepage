@@ -15,6 +15,7 @@ subtitle: "Strona główna"
   {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/icon.png"%}
   {% resourceLink "https://git.pingwiniasty.pl" "Git" %}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" %}
+  {% resourceLink "https://files.pingwiniasty.pl" "Files" "/files.png"%}
   {% resourceLink "https://dash.pingwiniasty.pl" "Dashboard" "/link.ico"%}
   {% resourceLink "https://logs.pingwiniasty.pl" "Logs" "/link.ico"%}
 </ul>
