@@ -8,7 +8,6 @@ This project is a simple, dynamic homepage built using [Eleventy](https://www.11
 
 - **Eleventy** for building the static site.
 - **Prettier** for code formatting.
-- Showcases useful tools for video downloading and log viewing.
 
 ## Installation
 
