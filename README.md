@@ -14,10 +14,7 @@ This project is a simple, dynamic homepage built using [Eleventy](https://www.11
 
 To get started with the project locally:
 
-1. Clone this repository:
-   ```bash
-   git clone <your-repository-url>
-   ```
+1. Clone this repository
 
 2. Navigate into the project directory:
    ```bash
