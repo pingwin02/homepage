@@ -16,6 +16,7 @@ To get started with the project locally:
 1. Clone this repository
 
 2. Navigate into the project directory:
+
    ```bash
    cd homepage
    ```
