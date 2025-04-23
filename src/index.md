@@ -22,7 +22,6 @@ subtitle: "Strona główna"
 
 <ul class="list-group mt-3">
   {% resourceLink "https://kosmicznezdjecia.ct8.pl" "Kosmiczne zdjęcia" "static/images/favicon.ico"%}
-  {% resourceLink "https://kursy.ct8.pl" "Kursy" "maintenance.webp"%}
   {% resourceLink "https://literalniesolver.ct8.pl" "Literalnie Solver"%}
 </ul>
 
