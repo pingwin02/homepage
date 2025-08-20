@@ -1,0 +1,22 @@
+{
+  "pl": {
+    "homepage": "Strona główna",
+    "about": "O stronie",
+    "aboutText": "Witaj! Znajdziesz tutaj linki do moich projektów, blogu, kanału oraz różnych zasobów, które tworzę i udostępniam.",
+    "usefulLinks": "Przydatne linki",
+    "projects": "Projekty",
+    "games": "Gry",
+    "old": "Stare",
+    "contact": "Kontakt"
+  },
+  "en": {
+    "homepage": "Homepage",
+    "about": "About",
+    "aboutText": "Welcome! Here you’ll find links to my projects, blog, channel, and various resources I create and share.",
+    "usefulLinks": "Useful Links",
+    "projects": "Projects",
+    "games": "Games",
+    "old": "Old stuff",
+    "contact": "Contact"
+  }
+}

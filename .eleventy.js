@@ -5,17 +5,25 @@ module.exports = function (eleventyConfig) {
       const dir = url.substring(0, url.lastIndexOf("/"));
       imgPath = favPath ? `${dir}${favPath}` : `${dir}/favicon.ico`;
     } else {
-      const base = url.startsWith("http") ? new URL(url).origin : url;
-      imgPath = favPath.startsWith("/") ? `assets${favPath}` : `${base}/${favPath || "favicon.ico"}`;
+      if (favPath.startsWith("/")) {
+        imgPath = `/assets${favPath}`;
+      } else {
+        const base = url.startsWith("http") ? new URL(url).origin : url;
+        imgPath = `${base}/${favPath || "favicon.ico"}`;
+      }
     }
+
     return `<li class="list-group-item">
-      <a href="${url}" rel="noopener noreferrer" class="text-decoration-none">
-        <img src="${imgPath}" class="favicon me-2" alt="${linkText}"> ${linkText}
-      </a>
-    </li>`;
+    <a href="${url}" rel="noopener noreferrer" class="text-decoration-none">
+      <img src="${imgPath}" class="favicon me-2" alt="${linkText}"> ${linkText}
+    </a>
+  </li>`;
   });
 
-  eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({
+    "src/assets": "assets",
+    "src/_scripts": "scripts"
+  });
 
   return { dir: { input: "src", includes: "_includes", output: "dist" } };
 };
