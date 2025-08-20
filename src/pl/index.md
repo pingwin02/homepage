@@ -32,13 +32,4 @@ title: "Pingwiniasty"
   {% resourceLink "/assets/game/FoxRush_v1.2.zip" "Fox Rush v1.2" "/FoxRush.png"%}
 </ul>
 
-<h4 class="mt-3">{{ i18n.pl.old }}</h4>
-
-<ul class="list-group mt-3">
-  {% resourceLink "/assets/mat" "Matematyka Królowa Nauk"%}
-  {% resourceLink "/assets/pk" "Polskie Krajobrazy"%}
-  {% resourceLink "/assets/us" "Układ Słoneczny"%}
-  {% resourceLink "/assets/lol" "LOL" "barka.png"%}
-</ul>
-
 <a id="hiddenLink" target="_blank" href="https://www.youtube.com/watch?v=Bd2eBm9Lou0" style="display: none; position: fixed; bottom: 10px; right: 10px; background: #333; color: #fff; padding: 5px 10px; border-radius: 50%; text-decoration: none;">?</a>
