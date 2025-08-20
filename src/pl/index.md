@@ -16,7 +16,7 @@ title: "Pingwiniasty"
   {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon-32x32.png"%}
   {% resourceLink "https://git.pingwiniasty.pl" "Git" %}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" "/overleaf.svg"%}
-  {% resourceLink "https://files.pingwiniasty.pl" "Files" "/files.png"%}
+  {% resourceLink "https://files.pingwiniasty.pl" "Pliki" "/files.png"%}
 </ul>
 
 <h4 class="mt-3">{{ i18n.pl.projects }}</h4>
