@@ -6,7 +6,7 @@ module.exports = function (eleventyConfig) {
       imgPath = favPath ? `${dir}${favPath}` : `${dir}/favicon.ico`;
     } else {
       if (favPath.startsWith("/")) {
-        imgPath = `/assets${favPath}`;
+        imgPath = `/assets/icons${favPath}`;
       } else {
         const base = url.startsWith("http") ? new URL(url).origin : url;
         imgPath = `${base}/${favPath || "favicon.ico"}`;
