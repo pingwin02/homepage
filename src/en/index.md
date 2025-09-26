@@ -13,10 +13,8 @@ title: "Pingwiniasty"
 <ul class="list-group mt-3">
   {% resourceLink "https://github.com/pingwin02" "Github" "/gh.svg"%}
   {% resourceLink "https://youtube.com/@pingwiniasty" "YouTube" "/yt.png"%}
-  {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon.svg"%}
-  {% resourceLink "https://git.pingwiniasty.pl" "Git" %}
+  {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon-32x32.png"%}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" "/overleaf.svg"%}
-  {% resourceLink "https://files.pingwiniasty.pl" "Files" "/files.png"%}
 </ul>
 
 <h4 class="mt-3">{{ i18n.en.projects }}</h4>
