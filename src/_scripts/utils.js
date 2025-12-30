@@ -27,11 +27,18 @@ function updateClock() {
   clockElement.innerHTML = `${time}<br>${date}`;
 }
 
-setInterval(updateClock, 1000);
-updateClock();
+// setInterval(updateClock, 1000);
+// updateClock();
 
 document.addEventListener("selectionchange", function () {
   const selection = window.getSelection().toString().trim();
   const hiddenLink = document.getElementById("hiddenLink");
   hiddenLink.style.display = selection.length > 0 ? "block" : "none";
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  const yearElement = document.getElementById("copyright-year");
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
 });
