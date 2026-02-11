@@ -1,2 +1,3 @@
 User-agent: *
+Allow: /assets/icons/
 Disallow: /assets/
