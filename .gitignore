@@ -1,5 +1,6 @@
 dist
-prod
 node_modules
-package-lock.json
+prod
 assets
+default.conf
+package-lock.json
