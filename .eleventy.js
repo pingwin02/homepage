@@ -20,6 +20,7 @@ module.exports = function (eleventyConfig) {
   </li>`;
   });
 
+  eleventyConfig.setServerPassthroughCopyBehavior("passthrough");
   eleventyConfig.addPassthroughCopy({
     "src/assets": "assets",
     "src/_scripts": "scripts",

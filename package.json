@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "scripts": {
     "start": "eleventy --serve",
-    "prestart": "rm -rf dist/* && prettier . --write",
+    "prestart": "rm -rf dist/* && npm run lint",
     "build": "rm -rf prod/* && eleventy --output=prod",
-    "prebuild": "rm -rf prod/* && rm -rf dist"
+    "prebuild": "rm -rf prod/* && rm -rf dist",
+    "lint": "prettier . --write"
   },
   "type": "commonjs",
   "devDependencies": {

@@ -42,3 +42,13 @@ document.addEventListener("DOMContentLoaded", function () {
     yearElement.textContent = new Date().getFullYear();
   }
 });
+
+let inputBuffer = "";
+document.addEventListener("keydown", function (e) {
+  inputBuffer += e.key.toLowerCase();
+  inputBuffer = inputBuffer.slice(-5);
+
+  if (inputBuffer === "barka") {
+    window.location.href = "assets/barka/";
+  }
+});
