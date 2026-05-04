@@ -15,6 +15,7 @@ title: "Pingwiniasty"
   {% resourceLink "https://youtube.com/@pingwiniasty?sub_confirmation=1" "YouTube" "/yt.png"%}
   {% resourceLink "https://blog.pingwiniasty.pl" "Blog" "/favicon-32x32.png"%}
   {% resourceLink "https://overleaf.pingwiniasty.pl" "Overleaf" "/overleaf.svg"%}
+  {% resourceLink "https://status.pingwiniasty.pl" "Status"%}
 </ul>
 
 <h4 class="mt-3">{{ i18n.pl.projects }}</h4>
