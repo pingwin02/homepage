@@ -44,12 +44,12 @@ To build the project for production:
 npm run build
 ```
 
-This will generate a production-ready version of the site in the `prod/` directory.
+This will generate a production-ready version of the site in the `prod/` directory and link static assets with zero disk duplication.
 
 ## Scripts
 
 - `npm start` — Start the local development server with live-reload.
-- `npm run build` — Build the site for production.
+- `npm run build` — Build the site for production with linked assets.
 - `npm run prestart` — Clean the `dist/` directory and run Prettier.
 - `npm run prebuild` — Clean the `prod/` and `dist/` directories.
 
