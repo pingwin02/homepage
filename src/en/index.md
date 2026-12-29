@@ -28,6 +28,7 @@ title: "Pingwiniasty"
 <h4 class="mt-3">{{ i18n.en.games }}</h4>
 
 <ul class="list-group mt-3">
+  {% resourceLink "/impostor/" "Impostor" "/impostor.svg"%}
   {% resourceLink "/assets/game/FoxRush_v1.2.zip" "Fox Rush v1.2" "/FoxRush.png"%}
 </ul>
 
